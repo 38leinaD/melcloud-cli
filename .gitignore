@@ -1,0 +1,6 @@
+# JBang cache
+.jbang/
+.claude
+
+# macOS
+.DS_Store
