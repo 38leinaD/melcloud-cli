@@ -2,7 +2,11 @@
 
 A command-line interface for controlling Mitsubishi heat pumps via the [MELCloud](https://app.melcloud.com) API.
 
-Built as a single-file [JBang](https://www.jbang.dev/) script using [Picocli](https://picocli.info/), [Jersey](https://eclipse-ee4j.github.io/jersey/) REST client, and Jakarta JSON-P.
+Built as a single-file Java / [JBang](https://www.jbang.dev/) script.
+
+Like the library? Consider buying me a cup of coffee!
+
+[Buy me a Coffee!](https://buymeacoffee.com/daplatzi)
 
 ## Requirements
 
